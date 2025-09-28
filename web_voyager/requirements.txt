@@ -1,0 +1,20 @@
+# Requirements for Web_voyager
+# Install with: pip install -r requirements.txt
+
+# Web server
+Flask
+
+# Browser automation (Playwright). After installing, run: playwright install
+playwright
+
+# SerpAPI client for general web search
+serpapi
+
+# Ollama LangChain adapter (local LLM). Ensure Ollama CLI/server is installed separately.
+langchain-ollama
+
+# Optional: pin versions if you need reproducible installs, e.g.
+# Flask==2.3.3
+# playwright==1.37.0
+# serpapi==4.0.0
+# langchain-ollama==0.1.0
